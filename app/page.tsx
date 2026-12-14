@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Icon from "@/components/Icon";
 import HeroParallax from "@/components/HeroParallax";
+import HeroDroneVideo from "@/components/HeroDroneVideo";
 import { BRANCHES, CROPS, waLink } from "@/lib/content";
 
 export default function InicioPage() {
@@ -11,14 +12,17 @@ export default function InicioPage() {
       <section id="inicio" className="hero">
         <div className="hero__bg">
           <div className="duotone" style={{ position: "absolute", inset: 0 }}>
+            {/* Video propio del T100. En la compu el fondo es el campo desenfocado (el drone se ve
+                nítido en la tarjeta de la derecha); en el celular, el video vertical completo.
+                El navegador elige una sola fuente según el ancho, así no se bajan las dos. */}
             <video
               autoPlay
               muted
               loop
               playsInline
               preload="auto"
-              poster="/images/hero-drone-t100-poster.jpg"
-              aria-label="Drone agrícola de carga aplicando sobre el cultivo"
+              poster="/images/hero-t100-movil-poster.jpg"
+              aria-label="Nuestro drone DJI Agras T100 volando sobre un lote de trigo"
               style={{
                 position: "absolute",
                 inset: 0,
@@ -27,8 +31,18 @@ export default function InicioPage() {
                 objectFit: "cover",
               }}
             >
-              <source src="/videos/hero-drone-t100.webm" type="video/webm" />
-              <source src="/videos/hero-drone-t100.mp4" type="video/mp4" />
+              <source
+                media="(min-width: 1024px)"
+                src="/videos/hero-fondo-campo.webm"
+                type="video/webm"
+              />
+              <source
+                media="(min-width: 1024px)"
+                src="/videos/hero-fondo-campo.mp4"
+                type="video/mp4"
+              />
+              <source src="/videos/hero-t100-movil.webm" type="video/webm" />
+              <source src="/videos/hero-t100-movil.mp4" type="video/mp4" />
             </video>
           </div>
           <div className="noise" />
@@ -135,7 +149,7 @@ export default function InicioPage() {
               style={{ position: "relative" }}
             >
               <div
-                className="duotone light ratio ratio-4-5"
+                className="ratio ratio-4-5"
                 style={{ boxShadow: "var(--shadow-glow)" }}
               >
                 <span
@@ -149,15 +163,9 @@ export default function InicioPage() {
                     color: "var(--brand-600)",
                   }}
                 >
-                  CASA CENTRAL
+                  NUESTRO DJI T100
                 </span>
-                <Image
-                  src="/fotos/local-bahia-blanca.jpg"
-                  alt="Campo de trigo listo para trabajar"
-                  fill
-                  sizes="(min-width: 1024px) 40vw, 90vw"
-                  style={{ objectFit: "cover" }}
-                />
+                <HeroDroneVideo />
               </div>
               <div className="hero__float-card">
                 <span className="icon-circle sm" style={{ marginBottom: 0 }}>
@@ -530,7 +538,7 @@ export default function InicioPage() {
           </div>
 
           <div
-            className="reveal ratio card-hover mobile-only"
+            className="reveal ratio card-hover"
             style={{
               maxWidth: 640,
               margin: "0 auto 48px",

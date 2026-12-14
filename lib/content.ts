@@ -8,10 +8,10 @@ export const SITE = {
   url: "https://verdeoseinsumos.com",
   description:
     "Insumos agrícolas, asesoramiento técnico y aplicación con drones en Bahía Blanca y la región.",
-  whatsappNumber: "5492914428412", // con código de país, sin "+" ni espacios (formato wa.me) — consultas generales
+  whatsappNumber: "542914405585", // con código de país, sin "+" ni espacios (formato wa.me) — consultas generales
   // Número aparte para todo lo relacionado al servicio de Drones (botones dentro de /drones
   // y del panel de Drones en /servicios).
-  whatsappNumberDrones: "5492920447514",
+  whatsappNumberDrones: "542914405585",
   email: "agrocebolla@gmail.com",
   address: "Bahía Blanca, Buenos Aires",
 };
@@ -82,7 +82,6 @@ export type Branch = {
 export const BRANCHES: Branch[] = [
   {
     name: "Bahía Blanca",
-    badge: "CASA CENTRAL",
     company: "Verdeos e Insumos Agropecuarios SRL",
     address: "Don Bosco 3195",
     phoneDisplay: "+54 9 291 488-2691",
@@ -117,7 +116,6 @@ export const BRANCHES: Branch[] = [
 
 export const OFFICES = {
   bahiaBlanca: {
-    badge: "CASA CENTRAL",
     name: "Bahía Blanca",
     address: "Don Bosco 3195 – Bahía Blanca",
     phoneDisplay: "+54 9 291 488-2691",
@@ -141,5 +139,5 @@ export const MAP_EMBED_SRC =
 export const SOCIAL_LINKS = {
   facebook: "https://www.facebook.com/verdeoseinsumos",
   instagram: "https://instagram.com/verdeoseinsumos",
-  whatsapp: `https://wa.me/${"5492914428412"}`,
+  whatsapp: `https://wa.me/${"542914405585"}`,
 };

@@ -284,19 +284,7 @@ export default function DronesPage() {
                   gap: 14,
                   marginTop: 28,
                 }}
-              >
-                <a
-                  href={waLink(
-                    "Hola, quiero consultar por servicio de Mapeo con el Mavic 3",
-                    SITE.whatsappNumberDrones,
-                  )}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-primary"
-                >
-                  <Icon name="whatsapp" /> Consultar por el Mavic 3
-                </a>
-              </div>
+              ></div>
             </div>
           </div>
         </div>
@@ -352,17 +340,6 @@ export default function DronesPage() {
                   marginTop: 28,
                 }}
               >
-                <a
-                  href={waLink(
-                    "Hola, quiero consultar por servicio de T100 para mi campo",
-                    SITE.whatsappNumberDrones,
-                  )}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-primary"
-                >
-                  <Icon name="whatsapp" /> Consultar por el T100
-                </a>
                 <VideoModal
                   src="/videos/video-instructivo-t100.mp4"
                   poster="/images/dji-t100-oficial.jpg"

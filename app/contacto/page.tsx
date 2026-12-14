@@ -39,7 +39,8 @@ export default function ContactoPage() {
             className="reveal hero__subtitle"
             style={{ transitionDelay: "140ms", maxWidth: 600 }}
           >
-            Escribinos por WhatsApp o dejanos tu mensaje — te respondemos a la
+            Escribinos por WhatsApp — nuestro asistente virtual responde al
+            instante, las 24 horas, o dejanos tu mensaje y te contactamos a la
             brevedad.
           </p>
         </div>
@@ -54,8 +55,18 @@ export default function ContactoPage() {
                   className="icon-circle"
                   style={{ background: "var(--brand-500)", color: "#fff" }}
                 >
-                  <Icon name="whatsapp" bare />
+                  <Icon name="bot" bare />
                 </div>
+                <span
+                  className="badge"
+                  style={{
+                    background: "var(--brand-100)",
+                    color: "var(--brand-600)",
+                    marginBottom: 14,
+                  }}
+                >
+                  ASISTENTE VIRTUAL 24/7
+                </span>
                 <a
                   href={waLink("Hola, quiero consultar o cotizar.")}
                   target="_blank"
@@ -63,9 +74,13 @@ export default function ContactoPage() {
                   className="btn btn-primary"
                   style={{ width: "100%", justifyContent: "center" }}
                 >
-                  Enviar WhatsApp
+                  <Icon name="whatsapp" /> Enviar WhatsApp
                 </a>
-                <p>¡Cualquier consulta o cotización!</p>
+                <p>
+                  Te responde al instante nuestro asistente: consultá tu saldo o
+                  pedí que te pasemos con un asesor o con el especialista en
+                  drones.
+                </p>
               </div>
 
               <ContactForm />

@@ -34,9 +34,15 @@ const PATHS: Record<string, string> = {
   clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>',
   droplet: '<path d="M12 2s7 8 7 13a7 7 0 11-14 0c0-5 7-13 7-13z"/>',
   check: '<path d="M5 13l4 4L19 7"/>',
+  bot: '<rect x="5" y="9" width="14" height="10" rx="3.5"/><line x1="12" y1="9" x2="12" y2="5"/><circle cx="12" cy="4" r="1.3" fill="currentColor" stroke="none"/><circle cx="9" cy="14" r="1.15" fill="currentColor" stroke="none"/><circle cx="15" cy="14" r="1.15" fill="currentColor" stroke="none"/><line x1="9.3" y1="18" x2="14.7" y2="18"/><line x1="3" y1="12.5" x2="5" y2="12.5"/><line x1="19" y1="12.5" x2="21" y2="12.5"/>',
+  search:
+    '<circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>',
+  package:
+    '<path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><line x1="12" y1="13" x2="12" y2="21"/>',
   phone:
     '<path d="M4.5 4.5c0-1 .8-1.8 1.8-1.8h1.6l1.8 4.4-1.8 1.8c1 2.6 3 4.6 5.6 5.6l1.8-1.8 4.4 1.8v1.6c0 1-.8 1.8-1.8 1.8C9.8 18 4.5 12.7 4.5 4.5z"/>',
   send: '<path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/>',
+  file: '<path d="M7 3h7l5 5v12a1 1 0 01-1 1H7a1 1 0 01-1-1V4a1 1 0 011-1z"/><path d="M14 3v5h5"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="16.5" x2="13" y2="16.5"/>',
   play: '<circle cx="12" cy="12" r="9"/><path d="M10 8.5l6 3.5-6 3.5v-7z" fill="currentColor" stroke="none"/>',
 };
 

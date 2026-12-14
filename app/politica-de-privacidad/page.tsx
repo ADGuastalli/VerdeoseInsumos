@@ -81,8 +81,8 @@ export default function PoliticaDePrivacidadPage() {
               </h2>
               <p>
                 {SITE.name} es una empresa dedicada a la venta de insumos
-                agrícolas, asesoramiento técnico y aplicación con drones, con
-                casa central en {OFFICES.bahiaBlanca.address} y sucursal en{" "}
+                agrícolas, asesoramiento técnico y aplicación con drones,
+                ubicada en {OFFICES.bahiaBlanca.address} y sucursal en{" "}
                 {OFFICES.villalonga.address}. Para cualquier consulta sobre esta
                 política o sobre tus datos personales podés escribirnos a{" "}
                 <a
@@ -421,8 +421,7 @@ export default function PoliticaDePrivacidadPage() {
                 >
                   {SITE.email}
                 </a>{" "}
-                o acercate a nuestra casa central en{" "}
-                {OFFICES.bahiaBlanca.address}.
+                o acercate a nuestras oficinas en {OFFICES.bahiaBlanca.address}.
               </p>
             </div>
           </div>

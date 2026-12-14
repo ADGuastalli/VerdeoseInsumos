@@ -75,17 +75,6 @@ export default function ServiciosPage() {
                 Nuestro objetivo es que cada insumo tenga sentido dentro del
                 sistema productivo.
               </p>
-              <a
-                href={waLink(
-                  "Hola, quiero consultar por insumos",
-                  SITE.whatsappNumber,
-                )}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-primary"
-              >
-                <Icon name="whatsapp" /> Consultar por WhatsApp
-              </a>
             </div>
             <div className="feature-panel__media" style={{ order: 2 }}>
               <Image
@@ -135,17 +124,6 @@ export default function ServiciosPage() {
                 Buscamos decisiones simples, eficientes y sustentables en el
                 tiempo.
               </p>
-              <a
-                href={waLink(
-                  "Hola, quiero consultar por asesoramiento",
-                  SITE.whatsappNumber,
-                )}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-primary"
-              >
-                <Icon name="whatsapp" /> Consultar por WhatsApp
-              </a>
             </div>
           </div>
 
@@ -180,17 +158,6 @@ export default function ServiciosPage() {
                 Tecnología aplicada al campo, con criterio técnico.
               </p>
               <div style={{ display: "flex", flexWrap: "wrap", gap: 14 }}>
-                <a
-                  href={waLink(
-                    "Hola, quiero consultar por servicio de Drones",
-                    SITE.whatsappNumberDrones,
-                  )}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-primary"
-                >
-                  <Icon name="whatsapp" /> Consultar por WhatsApp
-                </a>
                 <Link
                   href="/drones"
                   className="btn btn-ghost"
