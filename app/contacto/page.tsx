@@ -88,15 +88,6 @@ export default function ContactoPage() {
 
             <div className="reveal" style={{ transitionDelay: "120ms" }}>
               <div className="office-card">
-                <span
-                  className="badge office-card__badge"
-                  style={{
-                    background: "var(--brand-100)",
-                    color: "var(--brand-600)",
-                  }}
-                >
-                  {OFFICES.bahiaBlanca.badge}
-                </span>
                 <h3
                   style={{
                     fontWeight: 700,
