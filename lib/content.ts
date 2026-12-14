@@ -81,6 +81,7 @@ export type Branch = {
 
 export const BRANCHES: Branch[] = [
   {
+    badge: "CASA CENTRAL",
     name: "Bahía Blanca",
     company: "Verdeos e Insumos Agropecuarios SRL",
     address: "Don Bosco 3195",
