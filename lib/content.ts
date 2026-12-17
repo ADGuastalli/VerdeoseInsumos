@@ -11,6 +11,8 @@ export const SITE = {
   // Formato wa.me para un celular argentino: 54 + 9 + código de área (sin 0) + número (sin 15), sin "+" ni espacios.
   // Ej.: un celular de Bahía Blanca 291 440-5585 se escribe 5492914405585. Consultas generales.
   whatsappNumber: "5492914405585",
+  // Cómo se muestra el mismo número como texto (pie de página). Si cambia el número, cambiar las dos líneas.
+  whatsappDisplay: "+54 9 291 440-5585",
   // Número aparte para todo lo relacionado al servicio de Drones (botones dentro de /drones
   // y del panel de Drones en /servicios). Hoy es el mismo que el general: si drones tiene otro
   // WhatsApp, cambiarlo acá (mismo formato, con el 9 después del 54).
