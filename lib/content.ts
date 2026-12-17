@@ -8,10 +8,13 @@ export const SITE = {
   url: "https://verdeoseinsumos.com",
   description:
     "Insumos agrícolas, asesoramiento técnico y aplicación con drones en Bahía Blanca y la región.",
-  whatsappNumber: "542914405585", // con código de país, sin "+" ni espacios (formato wa.me) — consultas generales
+  // Formato wa.me para un celular argentino: 54 + 9 + código de área (sin 0) + número (sin 15), sin "+" ni espacios.
+  // Ej.: un celular de Bahía Blanca 291 440-5585 se escribe 5492914405585. Consultas generales.
+  whatsappNumber: "5492914405585",
   // Número aparte para todo lo relacionado al servicio de Drones (botones dentro de /drones
-  // y del panel de Drones en /servicios).
-  whatsappNumberDrones: "542914405585",
+  // y del panel de Drones en /servicios). Hoy es el mismo que el general: si drones tiene otro
+  // WhatsApp, cambiarlo acá (mismo formato, con el 9 después del 54).
+  whatsappNumberDrones: "5492914405585",
   email: "agrocebolla@gmail.com",
   address: "Bahía Blanca, Buenos Aires",
 };
@@ -140,5 +143,6 @@ export const MAP_EMBED_SRC =
 export const SOCIAL_LINKS = {
   facebook: "https://www.facebook.com/verdeoseinsumos",
   instagram: "https://instagram.com/verdeoseinsumos",
-  whatsapp: `https://wa.me/${"542914405585"}`,
+  // Usa el mismo número que el resto del sitio (antes estaba escrito a mano acá y se podía desfasar).
+  whatsapp: `https://wa.me/${SITE.whatsappNumber}`,
 };
